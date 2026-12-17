@@ -1,3 +1,3 @@
-# Dashboard access
+# Teaching activity
 
-This repository contains the lock screen and encrypted dashboard files only.
+A public teaching activity summary with non-sensitive status and counts.
